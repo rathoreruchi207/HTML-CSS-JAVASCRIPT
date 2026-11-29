@@ -1,0 +1,107 @@
+/* h2{
+    color: orange;
+} */
+/* p{
+    color:white;
+    background-color: blue;
+} */
+button{
+    color:white;
+    background-color: black;
+}
+
+/* 2 */
+h2{
+    font-family: league spartan;
+     color: #ffa511;
+     text-align: center;
+     font-size: 55px;
+     font-weight: 900;
+     letter-spacing: 2px;
+     line-height: 1.5;
+     text-decoration: double teal underline;
+     text-transform: uppercase;
+}
+
+/* 3 */
+#myid p {
+    color:green;
+}
+
+/* div[id="myid"] p {
+    color:green;
+} */
+
+/* 4 */
+ /* priority = last change  */
+div p{
+    background-color: black;;
+}
+.para{
+    background-color: blue;
+}
+p{
+    background-color: chartreuse;
+}
+
+
+/* 5 */
+div.greetDiv .greet{
+    background-color: green;;
+}
+.greetDiv p.greet{
+    background-color: blue;
+}
+.greetDiv .greet{
+    background-color: red;
+}
+
+/* 6 */
+div p{
+    background-color: black;;
+}
+.para{
+    background-color: blue;
+}
+p{
+    background-color: green;
+}
+
+/* 7 */
+body{
+    font-family:'Courier New' ;
+}
+h1{
+    color:#1b74e4;
+}
+button{
+    background-color: black;
+    color: white;
+}
+.userbtn{
+    background-color: aqua;
+}
+
+
+#outer{
+    height:200px;
+    width:70px;
+    border : 2px solid black;
+}
+.inner{
+    height:50px;
+    width:50px;
+    border : 2px solid black;
+    margin:10px;
+    border-radius: 50%;
+}
+#red{
+    background-color: red;
+}
+#yellow{
+    background-color: yellow;
+}
+#green{
+    background-color: green;
+}
+

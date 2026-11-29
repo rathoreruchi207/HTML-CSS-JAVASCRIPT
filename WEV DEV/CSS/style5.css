@@ -1,0 +1,65 @@
+/* Transform rotate */
+section{
+    margin-top:100px;
+}
+div{
+    height:50px;
+    width:200px;
+    text-align:center;
+    background-color: #ffa511;
+    border:2px solid black;
+    margin:10px;
+}
+div:nth-of-type(2n){
+     background-color: blue;
+}
+div:nth-of-type(3n){
+    background-color: crimson;
+}
+#one{
+  transform: rotate z(90deg);  
+   transform:  rotate z 90deg;
+}
+
+/* <hr>second method */
+
+/* div{
+    height:100px;
+    width:100px;
+    position:absolute;
+    background-color: #ffa511;
+    border:2px solid black;
+    top:200px;
+    left:200px;
+    margin:10px;
+    transform:rotate(90deg);
+    //transform:rotateX(45deg); 
+    // transform:rotateY(45deg); 
+     // transform:rotateZ(45deg); 
+    transform:rotateX(180deg);/*invisible
+    transform:rotateY(180deg);/*invisible
+    transform:rotateZ(180deg);
+     transform:rotateZ(90deg);
+} */
+
+
+/* scale */
+/* #two{
+    transform: scale(0.5);
+}
+div:hover{
+    /* transform:scaleY(2);  
+    transform:scale(2,0.5);
+} */
+
+
+/* translate */
+#three{
+    transform:translateX(-100px);
+}
+#four{
+    transform:skew(30deg);
+}
+#five{
+    transform:translateX(150px) rotate(30deg);
+}

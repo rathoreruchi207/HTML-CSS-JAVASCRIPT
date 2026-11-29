@@ -1,0 +1,52 @@
+ /* External stylesheet */
+ /* h1{
+    color:pink;
+    background-color: rgb(171, 206, 131);
+    }
+
+p{
+    color :chocolate;
+    background-color: rgb(184, 165, 169);
+}
+
+button{
+    color: blueviolet;
+    background-color: azure;
+} */
+
+
+/* RGB color system */
+/* body{
+    color:rgb(255,255,0)
+} */
+
+
+/* Hexadecimal color system */
+body{
+    color:#000000;
+    background-color: #ffffff;
+}
+
+/* text properties */
+p{
+    text-align: justify;
+    line-height: 2;
+    font-size: 15px;
+}
+h1{
+    text-align: start;
+    border:solid;
+    width: 50%;
+    /* text-decoration: blue wavy line-through; */
+    font-weight: lighter;
+    letter-spacing: 10px;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+}
+
+a{
+    text-decoration: none;
+    font-family:  Arial;
+    text-transform: lowercase;
+}
